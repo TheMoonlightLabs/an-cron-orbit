@@ -1,0 +1,7 @@
+name = "an-app-cron-orbit"
+main = "src/index.js"
+compatibility_date = "2025-12-01"
+
+[[routes]]
+pattern = "app-cron-orbit.sorcora.com"
+custom_domain = true
